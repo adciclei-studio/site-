@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Descompactar o site
-        run: unzip -q site.zip -d _site
+        run: unzip -q ./*.zip -d _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
